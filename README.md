@@ -1,2 +1,0 @@
-# LaRay
-Product Showcase Website
